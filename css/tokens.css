@@ -1,0 +1,32 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  --color-paper: oklch(24% 0.012 70); --color-paper-2: oklch(20% 0.012 70); --color-paper-3: oklch(16% 0.01 70);
+  --color-ink: oklch(94% 0.016 85); --color-ink-2: oklch(84% 0.02 85); --color-muted: oklch(74% 0.02 85);
+  --color-rule: oklch(42% 0.016 80);
+  --color-accent: oklch(80% 0.105 84); --color-accent-ink: oklch(22% 0.03 70); --color-focus: oklch(82% 0.18 86);
+  --color-mat: oklch(95% 0.012 88); --color-mat-ink: oklch(24% 0.014 70); --color-mat-ink-2: oklch(42% 0.014 70);
+  --color-frame: oklch(17% 0.01 60); --color-shadow: oklch(10% 0.01 60);
+  --color-wall-foyer: oklch(30% 0.035 62); --color-floor-foyer: oklch(19% 0.012 60);
+  --color-wall-cosmos: oklch(27% 0.055 258); --color-floor-cosmos: oklch(17% 0.03 258);
+  --color-wall-natura: oklch(31% 0.045 165); --color-floor-natura: oklch(19% 0.025 165);
+  --color-wall-humanitas: oklch(30% 0.075 22); --color-floor-humanitas: oklch(19% 0.04 22);
+  --color-wall-salon: oklch(26% 0.07 24); --color-wall-occulta: oklch(17% 0.022 320); --color-floor-occulta: oklch(11% 0.015 320);
+  --font-display: "Marcellus", ui-serif, Georgia, serif; --font-body: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif; --font-outlier: var(--font-display);
+  --radius-card: 2px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: 0 1.2svh 2.4svh -0.6svh oklch(10% 0.01 60 / 0.55);
+  --tracking-display: -0.01em; --nav-h: 64px;
+  --color-lamp: oklch(90% 0.075 82); --color-brass: oklch(68% 0.085 80); --color-brass-hi: oklch(86% 0.07 88); --color-brass-lo: oklch(38% 0.05 70);
+  --color-candle: oklch(84% 0.11 72); --color-candle-deep: oklch(58% 0.12 55); --color-door: oklch(19% 0.012 50); --color-door-2: oklch(24% 0.014 50);
+  --tex-velvet: url("../img/tex/velvet.jpg"); --tex-pine: url("../img/tex/pine.jpg");
+  --tex-leather: url("../img/tex/leather.jpg"); --tex-iron: url("../img/tex/iron.jpg");
+  --perspective: 1100px;
+  --color-iron: oklch(32% 0.035 48); --color-iron-hi: oklch(72% 0.06 60); --color-mat-core: oklch(98% 0.006 90);
+  --font-phonetic: "Gentium Book Plus", "Charis SIL", "Doulos SIL", ui-serif, serif;
+}
